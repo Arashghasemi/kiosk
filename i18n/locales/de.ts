@@ -124,6 +124,10 @@ export default {
       "offer": "Aktion"
     },
     "items": {
+      "parcelServiceHours": {
+        "title": "Geänderte Servicezeiten für den Paketshop",
+        "body": "Bitte beachten Sie, dass die Abgabe, Abholung und Rückgabe von Paketen nur bis 19:50 Uhr möglich sind – 10 Minuten vor Ladenschluss. Vielen Dank für Ihr Verständnis!"
+      },
       "parcelHermes": {
         "title": "Wechsel beim Paketshop: Hermes statt DHL",
         "body": "Ab dem 1. September 2026 ist DHL bei uns leider nicht mehr verfügbar. Dafür sind wir wieder Hermes-Paketshop – Pakete abgeben, abholen und Retouren sind bei uns wie gewohnt möglich."

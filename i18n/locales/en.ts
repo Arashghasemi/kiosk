@@ -125,6 +125,10 @@ export default {
       "offer": "Offer"
     },
     "items": {
+      "parcelServiceHours": {
+        "title": "Updated parcel shop service hours",
+        "body": "Please note that parcel drop-offs, collections and returns are available until 7:50 PM, 10 minutes before our store closes. Thank you for your understanding!"
+      },
       "parcelHermes": {
         "title": "Parcel shop update: Hermes instead of DHL",
         "body": "From 1 September 2026, DHL will no longer be available with us. In its place, we're once again a Hermes parcel shop — dropping off, picking up and returning parcels all continue as usual."
